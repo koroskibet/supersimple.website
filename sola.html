@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<style>
+   body {
+        margin: 0;
+		height: 100vh;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		background-color: black;
+		overflow: hidden;
+	  }
+	  .container{
+	  font-size: 10px;
+	  width: 40em;
+	  height: 40em;
+	  position: realtive;
+	  }
+	  .sun{
+	     position: absolute;
+		 top:15em;
+		 left:15em;
+		 width: 10em;
+		 background-color: yellow;
+		 border-radius:50%;
+		 box-shadow: 0 0 3em white;
+	 }
+	 .earth,.moon {
+	     position: absolute;
+	     border-style: solid;
+	     border-color: white transparent 
+	                transparent
+					transparent;
+				border-width: 0.1em 0.1em 0 0;
+				border-radius: 50%;
+				
+			}
+			.earth{
+			top: 5em;
+			left:5em;
+			width: 30em;
+			height: 30em;
+			animation: orbit 36.5s linear infinite;
+		}
+		.moon{
+		    top: 0;
+			right: 0;
+			width: 8em;
+			height: 8em;
+			animation: orbit 2.7s linear infinite;
+		}
+		.earth::before,
+		.moon::before {
+		    content: '';
+			position: absolute;
+			border-radius: 50%;
+		}
+		.earth::before {
+		   top: 2.8em;
+		   right: 2.8em;
+		   width: 3em;
+		   height: 3em;
+		   background-color: aqua;
+		 }
+		 .moon::before {
+		     top: 0.8em;
+			 right: 0.2em;
+			 width: 1.2em;
+			 height: 1.2em;
+			 background-color: silver;
+		}
+		@keyframes orbit {
+		   to{
+		      transform: rotate(360deg);
+			  		   
+		 }
+		 .moon::before {
+		     top: 0.8em;
+			 right: 0.2em;
+			 width: 1.2em;
+			 height: 1.2em;
+			 background-color: silver;
+					
+	 
+</style>
+</head>
+<body>
+    <div class="Container">
+	<div class="sun"</div>
+	<div class="earth">
+	   <div class="moon"></div>
+	   </div>
+	 </div>
+	 <div style="background-color:#FFF4A3;">
+  <h2>UNDERGRADUATE CATALOGUE</h2>
+  <p>Medicine & Surgery is the Main Course.</p>
+  <p>Egerton University has over 10 Thousand students.</p>
+</div>
+
+<div style="background-color:#FFC0C7;">
+  <h2>FHS</h2>
+  <p>Faculty of health science is located in Nakuru City.</p>
+  <p>It Has offer 1000 students.</p>
+</div>
+
+<div style="background-color:#D9EEE1;">
+  <h2>Nursing</h2>
+  <p>Nursing is located in Nakuru City.</p>
+  <p>Nursing  has almost 600 hundred students.</p>
+</div>
+</div>
+	 </body>
+	 </html>
+	   

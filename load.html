@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <style> 
+  body {
+	 backgound: #18d0f0;
+	 font-family: san-serif;
+	 height: 100vh;
+	 display: flex;
+	 align-items: center;
+	 justify-content: center;
+	 margin:0;
+	 padding:0;
+	 }
+    h1 {
+	 position: relative;
+	 color: #18d0f0;
+	 font-size: 60px
+	}
+	h1:before {
+	  content: attr(data-text);
+	  postion: absolute;
+	  overflow: hidden;
+	  max-width: 7em;
+	  white-space: nowrap;
+	  color:#fff;
+	  animation: loading 10s linear;
+	 }
+	 @keyframes loading { 
+	 0%
+	    {
+		  max-width: 0;
+		}
+	 {
+	 </style>
+</head>
+<body>
+  <h1 data-text="It's Loading">
+   It's loading</h1>
+</body>
+</html>
+   
